@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>String Showcase: My Basic Info</title>
+    <!-- PyScript links -->
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        h1 {
+            font-size: 22px;
+        }
+        form {
+            margin-bottom: 20px;
+        }
+        input {
+            margin: 5px 0;
+            padding: 5px;
+        }
+        button {
+            margin-top: 10px;
+            padding: 6px 12px;
+        }
+        #output {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 6px;
+            background-color: #f0f0f0;
+            white-space: pre-line; /* keep line breaks */
+        }
+    </style>
+</head>
+<body>
+    <h1>String Showcase: My Basic Info</h1>
+    
+    <form id="profile-form">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age"><br><br>
+
+        <label for="school">School:</label><br>
+        <input type="text" id="school" name="school"><br><br>
+
+        <button type="button" id="generate-btn">Generate Message</button>
+    </form>
+
+    <div id="output"></div>
+
+    <!-- Link to Python file -->
+    <py-script src="main.py"></py-script>
+</body>
+</html>
